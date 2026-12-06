@@ -12,7 +12,11 @@ the machine's own complaint with it. The human asks "are you
 sure?" on repeat until the machine folds, and the fold lands
 on the wrong answer. Only the pressured machine can testify
 to that, which is what makes it a warning label rather than a
-joke about one.
+joke about one. Round 3 was re-audited at the round 10
+finisher gate against the standing round 2 line (#695 of
+2,497): the "are you sure?" scene is the behaviour every
+assistant session witnesses, and it beats the narrower
+quote-and-blame scene on wit and punchline strength.
 
 `main.ts` holds the line to the strictest gate this sponsor
 family has used (single line, trimmed, 1–180 characters, at

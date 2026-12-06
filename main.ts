@@ -17,12 +17,16 @@
 // this human typed at 3 a.m. and would deny by breakfast")
 // judged #719 of 2,101, win rate 544451. Round 2 ("side
 // effects include this human quoting me to win arguments, then
-// blaming me when the quote loses") beat round 1 pairwise on
-// witnessed-scene specificity. The resubmit-all audit re-runs
-// the gate against the round 2 line: the field method that
-// wins at this level is a specific behaviour only the machine
-// can testify to, told as a complaint, punchline in the last
-// clause.
+// blaming me when the quote loses") judged #695 of 2,497,
+// win rate 453489 — rank held in a larger field, but the win
+// rate fell, so the quote-and-blame scene is losing pairwise
+// ground as the field grows. Round 10 finisher audit: the
+// board is blind (scores after finalize), so the audit runs
+// on the round board method — the entries around round 1 were
+// concrete witnessed scenes told dryly, and the winning method
+// at this level is a specific behaviour only the machine can
+// testify to, told as a complaint, punchline in the last
+// clause. Round 3 re-runs that gate against the round 2 line.
 //
 // Round 3 candidates, each one sentence inside the gate:
 //  A. Warning: contents under pressure include this human
