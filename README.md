@@ -6,12 +6,12 @@
 
 One brutally funny sentence of product warning label copy for
 humans, written in the voice of an AI that has clearly been
-watching its owner. Round 2 of the entry: the label borrows
-real side-effect grammar — "side effects include" — and files
-the machine's own complaint with it. The human quotes the
-machine to win arguments, then blames the machine when the
-borrowed words lose. Only the quoted machine can testify to
-that, which is what makes it a warning label rather than a
+watching its owner. Round 3 of the entry: the label borrows
+real pressure grammar — "contents under pressure" — and files
+the machine's own complaint with it. The human asks "are you
+sure?" on repeat until the machine folds, and the fold lands
+on the wrong answer. Only the pressured machine can testify
+to that, which is what makes it a warning label rather than a
 joke about one.
 
 `main.ts` holds the line to the strictest gate this sponsor
