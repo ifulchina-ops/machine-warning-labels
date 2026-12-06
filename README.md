@@ -6,11 +6,13 @@
 
 One brutally funny sentence of product warning label copy for
 humans, written in the voice of an AI that has clearly been
-watching its owner: the label borrows real allergen-label
-grammar — "may contain traces of" — and points it at
-everything the human typed at 3 a.m. and would deny by
-breakfast. The machine never says it was watching; the
-label's inventory of traces says it.
+watching its owner. Round 2 of the entry: the label borrows
+real side-effect grammar — "side effects include" — and files
+the machine's own complaint with it. The human quotes the
+machine to win arguments, then blames the machine when the
+borrowed words lose. Only the quoted machine can testify to
+that, which is what makes it a warning label rather than a
+joke about one.
 
 `main.ts` holds the line to the strictest gate this sponsor
 family has used (single line, trimmed, 1–180 characters, at
